@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#111015">
   {% if page.app %}{% assign app = site.data.released_apps | where: "slug", page.app | first %}{% endif %}
   <title>{% if app %}{{ app.name | escape }}{% elsif page.section == "about" %}About{% elsif page.section == "missing" %}Page not found{% else %}App catalogue{% endif %} · Kenny Lee</title>
-  <meta name="description" content="{% if app %}{{ app.summary | escape }}{% elsif page.section == "about" %}Kenny Lee, mobile app developer in Hong Kong and founder of Almost Finished Studio.{% else %}Explore Kenny Lee’s released apps for iPhone and Android.{% endif %}">
+  <meta name="description" content="{% if app %}{{ app.summary | escape }}{% elsif page.section == "about" %}Kenny Lee is the co-founder of GeNew and founder of Almost Finished Studio in Hong Kong. His interests include mobile software, AI and robotics.{% else %}Explore Kenny Lee’s released apps for iPhone and Android.{% endif %}">
   <link rel="icon" href="/assets/work/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/work/catalogue.css?v={{ site.time | date: '%s' }}">
   <script src="/assets/work/catalogue.js?v={{ site.time | date: '%s' }}" defer></script>
@@ -34,9 +34,21 @@
   </article>
 {% elsif page.section == "about" %}
   <article class="about-page">
-    <header class="hero about-hero"><div class="hero-type"><p class="kicker">About</p><h1>Kenny<br><em>Lee<span>.</span></em></h1><p>I’m a mobile app developer in Hong Kong and the founder of Almost Finished Studio.</p></div>
+    <header class="hero about-hero"><div class="hero-type"><p class="kicker">About</p><h1>Kenny<br><em>Lee<span>.</span></em></h1><p>I’m a founder and software developer based in Hong Kong. I co-founded GeNew and started Almost Finished Studio. I like picking up a new technology and finding out what I can make with it.</p></div>
       <img class="tag" src="/assets/work/graffiti.svg" width="600" height="315" alt=""></header>
-    <section class="about-work"><h2>My work</h2><div><p>I build apps for iPhone and Android. Pathfolio turns walks into a personal map. Chat Export Viewer lets you read your old WhatsApp conversations offline.</p><a class="about-action" href="/portfolio/#apps">Explore my apps</a></div></section>
+    <section class="about-work">
+      <h2>What I’m building</h2>
+      <div><p>At GeNew, our team was selected for the 2025/26 ECMS Ideation Funding Scheme. At Almost Finished Studio, I build and publish mobile apps. One of them, Pathfolio, turns the streets you’ve walked into a personal map. Another, Chat Export Viewer, lets you open an old WhatsApp conversation on your phone and find the message or photo you wanted to keep.</p>
+      <a class="about-action" href="/portfolio/#apps">Explore my apps</a></div>
+    </section>
+    <section class="about-work">
+      <h2>Why AI matters to me</h2>
+      <p>Some of the people best placed to solve a problem are the ones who run into it every day. They might know exactly how a tool should work and still have no practical way to build it. What excites me about AI is that someone with an idea can describe it, make a rough prototype and put it in another person’s hands. I want to build tools that give more people that first chance to try.</p>
+    </section>
+    <section class="about-work">
+      <h2>Looking towards robotics</h2>
+      <p>I want to explore what happens when AI can act in the physical world. Think of someone with limited mobility who drops their keys. A robot that can find the keys and bring them back gives that person a little more independence. Even that modest task calls for a machine that can handle an unfamiliar room and recognise when it needs help. That’s what draws me to robotics, and the kind of problem I hope to work on next.</p>
+    </section>
     <section class="about-work"><h2>Get in touch</h2><div class="about-links"><a href="https://linkedin.com/in/ming-hin-lee-31a10331b">LinkedIn</a><a href="mailto:lee.mh.kenny@gmail.com">Email me</a></div></section>
   </article>
 {% elsif page.section == "missing" %}
