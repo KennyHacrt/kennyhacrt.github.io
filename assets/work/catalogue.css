@@ -96,32 +96,31 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 }
 .about-hero .hero-type { grid-area: identity; align-self: end; }
 .founder-intro { grid-area: bio; align-self: start; max-width: 39ch; color: var(--muted); font-size: 1.06rem; }
-.founder-portrait { grid-area: portrait; width: min(100%, 21rem); margin: 0 auto; }
-.portrait-photo { display: block; width: 100%; height: auto; }
-.about-byline { display: flex; align-items: center; gap: .7rem; margin-bottom: 1rem; }
-.about-byline .kicker { margin: 0; }
-.portrait-signature { width: 3rem; height: auto; }
+.founder-portrait { grid-area: portrait; position: relative; width: min(93%, 21rem); margin: 0 auto; }
+.portrait-photo { display: block; width: 100%; height: auto; border-radius: 50%; }
+.portrait-signature { position: absolute; right: -4%; bottom: 0; width: 32%; height: auto; }
 .venture-brand { display: flex; align-items: center; gap: .85rem; margin-bottom: 1rem; }
-.venture-brand > img { flex: none; width: clamp(2.8rem, 4vw, 3.75rem); height: auto; border-radius: 20%; }
+.venture-brand > img { flex: none; width: clamp(3.25rem, 4vw, 3.75rem); height: auto; border-radius: 20%; }
 .venture-brand h3 { margin: .2rem 0 0; }
-.programme-credit { display: inline-flex; align-items: center; gap: .7rem; margin-bottom: .55rem; }
-.programme-credit img { display: block; width: 4.8rem; height: auto; padding: .25rem; background: white; border-radius: .3rem; }
-.programme-credit strong, .programme-credit small { display: block; }
-.programme-credit small { color: var(--muted); }
-.venture h4.project-brand { display: flex; align-items: center; gap: .55rem; margin-bottom: .45rem; }
-.project-brand img { border-radius: 20%; }
+.venture-projects { list-style: none; padding: 0; margin: 1.6rem 0; display: grid; gap: 1.3rem; }
+.venture-projects li { display: grid; grid-template-columns: 44px minmax(0,1fr); align-items: start; gap: .8rem; }
+.venture-projects img { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; }
+.venture-projects h4 { margin: 0 0 .25rem; }
+.project-link { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; margin-top: .45rem; padding: .35rem .8rem; background: var(--panel); border-radius: 6px; font-size: .9rem; font-weight: 600; }
+.venture-support { padding-top: .9rem; border-top: 1px solid var(--line); }
+.venture-support h4 { margin: 0 0 .55rem; color: var(--muted); font-size: .85rem; }
+.venture-support a { display: grid; grid-template-columns: 52px 1fr; align-items: center; gap: .7rem; min-height: 44px; padding: .25rem 0; font-size: .9rem; }
+.venture-support img { width: 52px; height: 24px; object-fit: contain; border-radius: 3px; background: #fff; padding: 2px; }
+.venture-support small { display: block; color: var(--muted); font-size: .8rem; }
 @media (max-width: 600px) {
   .hero.about-hero { grid-template-areas: "identity portrait" "bio bio"; grid-template-columns: 1fr 1fr; align-items: center; }
   .about-hero .hero-type { align-self: center; }
-  .founder-portrait { width: min(100%, 12rem); }
+  .founder-portrait { width: min(93%, 12rem); }
   .founder-intro { font-size: 1rem; }
 }
 .venture .about-action { gap: .7rem; }
 .venture a:hover { color: var(--cyan); }
 .venture .about-action:hover { background: var(--cyan); color: var(--base); }
-.exhibition { display: flex; align-items: center; gap: .9rem; margin-top: 1.5rem; }
-.exhibition img { flex: none; width: 4.6rem; height: auto; border-radius: .7rem; }
-.exhibition h4 { margin: 0 0 .25rem; }
 .studio-apps { list-style: none; padding: 0; margin: 1.35rem 0 .15rem; display: grid; gap: .5rem; }
 .studio-apps a { display: inline-flex; align-items: center; gap: .8rem; min-height: 44px; font-weight: 600; }
 .studio-apps img { width: 42px; height: 42px; border-radius: 10px; }
