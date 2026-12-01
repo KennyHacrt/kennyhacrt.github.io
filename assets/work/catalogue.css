@@ -79,6 +79,29 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 .about-action,.about-links a{display:inline-flex;min-height:44px;align-items:center;background:var(--ink);color:var(--base);border-radius:6px;padding:.45rem 1rem;font-weight:700}
 .about-links{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
 .about-links a:hover{background:var(--cyan);color:var(--base)}
+.founder-story {
+  padding: 2rem 0 2.6rem;
+  border-top: 1px solid var(--line);
+}
+.founder-story > h2 { margin-bottom: 1.8rem; }
+.ventures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2.5rem, 7vw, 7rem); }
+.venture h3 { margin: .35rem 0 .75rem; font: 700 clamp(2rem, 4vw, 3.4rem)/1 var(--display); }
+.venture h4 { margin: 1.35rem 0 .3rem; font-size: 1.1rem; line-height: 1.25; }
+.venture p:not(.kicker) { max-width: 50ch; color: var(--muted); line-height: 1.55; }
+.story-link { color: var(--ink); text-decoration: underline; text-underline-offset: .18em; }
+.venture .about-action { gap: .7rem; }
+.venture a:hover { color: var(--cyan); }
+.venture .about-action:hover { background: var(--cyan); color: var(--base); }
+.exhibition { display: flex; align-items: center; gap: .9rem; margin-top: 1.5rem; }
+.exhibition img { flex: none; width: 4.6rem; height: auto; border-radius: .7rem; }
+.exhibition h4 { margin: 0 0 .25rem; }
+.studio-apps { list-style: none; padding: 0; margin: 1.35rem 0 .15rem; display: grid; gap: .5rem; }
+.studio-apps a { display: inline-flex; align-items: center; gap: .8rem; min-height: 44px; font-weight: 600; }
+.studio-apps img { width: 42px; height: 42px; border-radius: 10px; }
+@media (max-width: 760px) {
+  .ventures { grid-template-columns: 1fr; gap: 2rem; }
+  .venture + .venture { border-top: 1px solid var(--line); padding-top: 1.6rem; }
+}
 @media(max-width:600px){.about-work{grid-template-columns:1fr;gap:.75rem;padding:1.6rem 0}.about-hero{grid-template-columns:1.2fr .8fr}}
 
 .social-dock {
