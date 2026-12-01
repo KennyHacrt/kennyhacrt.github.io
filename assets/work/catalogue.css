@@ -78,6 +78,7 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 .about-action{margin:.9rem 0 0}
 .about-action,.about-links a{display:inline-flex;min-height:44px;align-items:center;background:var(--ink);color:var(--base);border-radius:6px;padding:.45rem 1rem;font-weight:700}
 .about-links{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+.about-links a{gap:.5rem}
 .about-links a:hover{background:var(--cyan);color:var(--base)}
 .founder-story {
   padding: 2rem 0 2.6rem;
