@@ -8,8 +8,8 @@
   <title>{% if app %}{{ app.name | escape }}{% elsif page.section == "about" %}About{% elsif page.section == "missing" %}Page not found{% else %}App catalogue{% endif %} · Kenny Lee</title>
   <meta name="description" content="{% if app %}{{ app.summary | escape }}{% elsif page.section == "about" %}Kenny Lee, mobile app developer in Hong Kong and founder of Almost Finished Studio.{% else %}Explore Kenny Lee’s released apps for iPhone and Android.{% endif %}">
   <link rel="icon" href="/assets/work/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/work/catalogue.css">
-  <script src="/assets/work/catalogue.js" defer></script>
+  <link rel="stylesheet" href="/assets/work/catalogue.css?v={{ site.time | date: '%s' }}">
+  <script src="/assets/work/catalogue.js?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
