@@ -96,9 +96,11 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 }
 .about-hero .hero-type { grid-area: identity; align-self: end; }
 .founder-intro { grid-area: bio; align-self: start; max-width: 39ch; color: var(--muted); font-size: 1.06rem; }
-.founder-portrait { grid-area: portrait; position: relative; width: min(80%, 17rem); margin: 0 auto; }
-.portrait-photo { display: block; width: 100%; height: auto; border-radius: 50%; }
-.portrait-signature { position: absolute; bottom: -2%; right: -9%; width: 43%; height: auto; }
+.founder-portrait { grid-area: portrait; width: min(100%, 21rem); margin: 0 auto; }
+.portrait-photo { display: block; width: 100%; height: auto; }
+.about-byline { display: flex; align-items: center; gap: .7rem; margin-bottom: 1rem; }
+.about-byline .kicker { margin: 0; }
+.portrait-signature { width: 3rem; height: auto; }
 .venture-brand { display: flex; align-items: center; gap: .85rem; margin-bottom: 1rem; }
 .venture-brand > img { flex: none; width: clamp(2.8rem, 4vw, 3.75rem); height: auto; border-radius: 20%; }
 .venture-brand h3 { margin: .2rem 0 0; }
@@ -111,7 +113,7 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 @media (max-width: 600px) {
   .hero.about-hero { grid-template-areas: "identity portrait" "bio bio"; grid-template-columns: 1fr 1fr; align-items: center; }
   .about-hero .hero-type { align-self: center; }
-  .founder-portrait { width: min(90%, 10rem); }
+  .founder-portrait { width: min(100%, 12rem); }
   .founder-intro { font-size: 1rem; }
 }
 .venture .about-action { gap: .7rem; }
