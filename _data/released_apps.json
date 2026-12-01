@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "pathfolio",
+    "name": "Pathfolio: Fog Map",
+    "category": "Travel",
+    "summary": "Reveal the streets you’ve walked on a personal fog map.",
+    "description": "Pathfolio starts with a map covered in fog. As you walk, GPS records your route and uncovers the streets you visit. Your trails, saved places and flight records become a travel journal you can revisit.",
+    "features": [
+      "Record a walk and replay the route afterwards.",
+      "Save places from shared Instagram posts for a future trip.",
+      "Keep flight records in your travel passport."
+    ],
+    "apple": "https://apps.apple.com/app/id6828078692",
+    "privacy": "https://kennyhacrt.github.io/pathfolio-privacy/",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/98/ff/e098ffa9-4ae0-765a-c9c9-48932fa90465/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "screens": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/e6/04/cbe604f6-cb40-4d3b-30f1-c55c026d7bc0/01.png/320x480bb.jpg",
+        "alt": "Pathfolio: Fog Map store screenshot 1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/72/97/c57297a3-9cc3-aeba-c0b3-c8d36bbbbd9b/02.png/320x480bb.jpg",
+        "alt": "Pathfolio: Fog Map store screenshot 2"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/8e/26/dc8e2662-98bc-a341-1e36-114303851e86/03.png/320x480bb.jpg",
+        "alt": "Pathfolio: Fog Map store screenshot 3"
+      }
+    ]
+  },
+  {
+    "slug": "chat-export-viewer",
+    "name": "Chat Export Viewer",
+    "category": "Messaging",
+    "summary": "Read exported WhatsApp chats and their attachments offline.",
+    "description": "Open a WhatsApp export on your phone and browse the conversation with senders, timestamps and media together. Import a text file or a ZIP archive with attachments, then jump to the date or message you want.",
+    "features": [
+      "Import WhatsApp TXT and ZIP exports from your files.",
+      "Search messages and browse the photos, voice notes and documents included in the export.",
+      "Create a backup for re-import, or export a PDF with Premium."
+    ],
+    "apple": "https://apps.apple.com/app/id6823962160",
+    "play": "https://play.google.com/store/apps/details?id=com.chatexportviewer.app",
+    "privacy": "https://github.com/KennyHacrt/chat-export-viewer-privacy/blob/master/PRIVACY_POLICY.md",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/18/28/c1182860-13b6-c7f5-6bb3-2ca24831d05d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "screens": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/28/de/7228de9a-e285-c596-5322-df2b9de23c1b/01-home.png/320x480bb.jpg",
+        "alt": "Chat Export Viewer store screenshot 1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/47/23/774723ef-3034-5c4a-1556-65fed4b175b7/02-inbox.png/320x480bb.jpg",
+        "alt": "Chat Export Viewer store screenshot 2"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/98/38/b8983880-c140-7018-abe1-081a63066fc9/03-chat.png/320x480bb.jpg",
+        "alt": "Chat Export Viewer store screenshot 3"
+      }
+    ]
+  },
+  {
+    "slug": "one-line",
+    "name": "One Line: Connect Puzzle",
+    "category": "Puzzle game",
+    "summary": "Fill the board with one unbroken line through numbered checkpoints.",
+    "description": "Start at 1, cross the numbered checkpoints in order and visit every open cell exactly once. Walls change the shape of the route, so a move that works near the start can leave you stuck at the end.",
+    "features": [
+      "Play through 1,000 levels, including offline puzzles.",
+      "Take on the daily puzzle and track your streak.",
+      "Revisit boards to improve your best results."
+    ],
+    "apple": "https://apps.apple.com/app/id6826779398",
+    "privacy": "https://kennyhacrt.github.io/one-line-privacy/",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/02/18/250218b3-3f52-8983-1693-15e4de9d7371/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "screens": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/44/4e/73444e89-15e2-d89d-a264-f513f34fe21d/01-home.png/320x480bb.jpg",
+        "alt": "One Line: Connect Puzzle store screenshot 1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e5/13/2de51330-5604-b33c-97f1-1fd4491c0f40/02-play.png/320x480bb.jpg",
+        "alt": "One Line: Connect Puzzle store screenshot 2"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/0d/5e/f10d5e77-2c48-722b-12da-0aed6d79c5b8/03-board.png/320x480bb.jpg",
+        "alt": "One Line: Connect Puzzle store screenshot 3"
+      }
+    ]
+  },
+  {
+    "slug": "vaultlink",
+    "name": "VaultLink: Password Vault",
+    "category": "Utilities",
+    "summary": "Map the connections between logins, sign-up accounts and recovery identities.",
+    "description": "VaultLink organises credentials around the accounts they depend on. A visual graph shows which identity was used to register a login and which one can help recover it.",
+    "features": [
+      "Explore how accounts connect in the identity graph.",
+      "Group entries by category and use iOS AutoFill.",
+      "Keep the vault on your device or enable encrypted sync."
+    ],
+    "note": "The store listing describes the encryption as experimental and unaudited. Use test credentials only.",
+    "apple": "https://apps.apple.com/app/id6833557739",
+    "privacy": "https://kennyhacrt.github.io/vaultlink-privacy/",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/1e/40/ef1e4055-24ff-f924-36cb-d761c3511c18/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "screens": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/6b/6a/616b6a8d-fb51-adfd-fcf3-461e45a77f29/01_graph.png/320x480bb.jpg",
+        "alt": "VaultLink: Password Vault store screenshot 1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/81/d5/ed81d588-53a1-ba93-f6ed-28ea244706d9/02_groups.png/320x480bb.jpg",
+        "alt": "VaultLink: Password Vault store screenshot 2"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/56/f9/2356f945-ba8d-35ff-e5d8-58c117e7902e/03_categories.png/320x480bb.jpg",
+        "alt": "VaultLink: Password Vault store screenshot 3"
+      }
+    ]
+  },
+  {
+    "slug": "ins-chat-export-viewer",
+    "name": "INS Chat Export Viewer",
+    "category": "Messaging",
+    "summary": "Turn an Instagram message export into conversations you can browse offline.",
+    "description": "Open an Instagram export on your Android phone to read messages in conversation order. The viewer brings split threads together and lets you revisit media included in the archive.",
+    "features": [
+      "Import an Instagram export ZIP and browse its conversations.",
+      "Search past messages, open photos and listen to voice notes.",
+      "Save a conversation as a PDF with Premium."
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.instagramextract.app",
+    "privacy": "https://github.com/KennyHacrt/instagram-extract-privacy/blob/master/PRIVACY_POLICY.md",
+    "icon": "https://play-lh.googleusercontent.com/YaJJ5GoaaKR550XMGIaOcYH2rO7CIB1MHlyO-4uLVWXkdvpKcWTlQSEeQE193Wlw0CPUrTcUHU23Zv6vz686=s0-br30",
+    "screens": [
+      {
+        "url": "https://play-lh.googleusercontent.com/ItrEST7Vsoz0BuhKSa58GXhl_RZ2I77lr1tcw3lqytThroHPDEHBrGu8yBN3BXLgDo0vG-TzUCdqyYp-lkFk=w1052-h592",
+        "alt": "INS Chat Export Viewer store screenshot 1"
+      },
+      {
+        "url": "https://play-lh.googleusercontent.com/SJDky574C_mRBmmcbAedZmHpdCLVTCXtg1As39S2bPHqgsnXeZ1j5tpwjGtB1wrhWGHKDCWuuF4ifTit_4zsXvE=w1052-h592",
+        "alt": "INS Chat Export Viewer store screenshot 2"
+      },
+      {
+        "url": "https://play-lh.googleusercontent.com/zhnZTOdtrTyUpSx4_vFg70pChiuKq_DQGRMfg4cSnUuPOFr93KpmEw9QrAATHrq6yJZAi2ZPVHXwdMVdCJtk=w1052-h592",
+        "alt": "INS Chat Export Viewer store screenshot 3"
+      }
+    ]
+  },
+  {
+    "slug": "zentap",
+    "name": "功德滿滿 · ZenTap",
+    "category": "Lifestyle",
+    "summary": "Tap a digital wooden fish and keep a daily count.",
+    "description": "Each tap plays a wooden-fish sound and adds a point. Set a rhythm for automatic tapping or keep a floating wooden fish on screen while you use another Android app.",
+    "features": [
+      "Track your daily taps and lifetime total.",
+      "Set the interval for automatic tapping.",
+      "Choose your tap sound, pop-up words or a custom wooden-fish image."
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.zentap.zen_tap",
+    "privacy": "https://github.com/KennyHacrt/gongde-manman-privacy/blob/master/PRIVACY_POLICY.md",
+    "icon": "https://play-lh.googleusercontent.com/lPhXMgjNiMktikbv65V_214q13uiKXWhb-mcmvEaMZbo5q4_y-JT7OvBBTMQhhtBxe4OpkLRZgMLHyhjE_rLoQ=s0-br30",
+    "screens": [
+      {
+        "url": "https://play-lh.googleusercontent.com/2YL2CUuom9neUmo8jCc1AIDAjyH12G4CK4EoWqdG8Kc413Fn2C2ksQCP6A0H8mkNo0MUtJaS_4PWdKbN3dX3bZ8=w1052-h592",
+        "alt": "功德滿滿 · ZenTap store screenshot 1"
+      },
+      {
+        "url": "https://play-lh.googleusercontent.com/9yw-VmmWeuYyAz_ATAJVYg_eF5tf3Uz7mfX0UcwzZl1-bdtzyoLkBvrfsl73Rimbhp8rOdwiUlruKB4wMMlusQ=w1052-h592",
+        "alt": "功德滿滿 · ZenTap store screenshot 2"
+      },
+      {
+        "url": "https://play-lh.googleusercontent.com/IFwdlRixvGZFfG8vMgWwVDU0Blxi0Qe4kwtuDSGzDKwLzMQ3BWRYH-zWkQNSGp6Sc_fOfenLu59kGLAqycao=w1052-h592",
+        "alt": "功德滿滿 · ZenTap store screenshot 3"
+      }
+    ]
+  }
+]

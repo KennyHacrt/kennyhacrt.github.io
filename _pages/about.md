@@ -1,9 +1,8 @@
 ---
-permalink: /
+permalink: /about/
 title: "About Me"
 author_profile: true
 redirect_from: 
-  - /about/
   - /about.html
 ---
 
@@ -11,8 +10,4 @@ I am an undergraduate student in the Department of Data Science and Artificial I
 
 {% include image.html url="/images/IMG_5133.JPG" description="Meeting with Chiyu Tan Kah Kee FinTech Scholarship donors" %}
 
-Latest News
-===
-*
-
-
+[Academic projects](/portfolio/archive/) · [Released apps](/portfolio/)

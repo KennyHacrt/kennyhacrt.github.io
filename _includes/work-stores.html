@@ -1,0 +1,11 @@
+{% assign product = include.product %}
+<div class="stores" aria-label="{{ product.name | escape }} stores">
+{% if product.apple %}<a class="store" href="{{ product.apple | escape }}" aria-label="{{ product.name | escape }} on the App Store">{% else %}<span class="store off" aria-disabled="true">{% endif %}
+  <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 1.5c.1 1.3-.4 2.5-1.2 3.4-.8 1-2 1.6-3.2 1.5-.2-1.2.4-2.5 1.2-3.4.8-.8 2-1.4 3.2-1.5ZM20.3 17.1c-.5 1.2-.8 1.8-1.5 2.9-.9 1.2-2 2.6-3.5 2.6-1.3 0-1.7-.8-3.4-.8-1.6 0-2.1.8-3.4.8-1.4.1-2.5-1.3-3.4-2.5-2.4-3.4-3.3-8.4-.9-11.2 1.2-1.5 3-2.1 4.7-1.9 1.3.1 2.3.9 3.1.9.8 0 2.1-1 3.7-1 1.5 0 3.1.7 4.2 2.1-3.6 2-3 6.8.4 8.1Z"/></svg>
+  <span>App Store{% unless product.apple %}<small>Unavailable</small>{% endunless %}</span>
+{% if product.apple %}</a>{% else %}</span>{% endif %}
+{% if product.play %}<a class="store" href="{{ product.play | escape }}" aria-label="{{ product.name | escape }} on Google Play">{% else %}<span class="store off" aria-disabled="true">{% endif %}
+  <svg class="store-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 2.5v19l16.5-9.5L4 2.5Zm0 0L15 15m-11 6.5L15 9"/></svg>
+  <span>Google Play{% unless product.play %}<small>Coming soon</small>{% endunless %}</span>
+{% if product.play %}</a>{% else %}</span>{% endif %}
+</div>
