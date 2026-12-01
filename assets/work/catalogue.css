@@ -88,7 +88,32 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 .venture h3 { margin: .35rem 0 .75rem; font: 700 clamp(2rem, 4vw, 3.4rem)/1 var(--display); }
 .venture h4 { margin: 1.35rem 0 .3rem; font-size: 1.1rem; line-height: 1.25; }
 .venture p:not(.kicker) { max-width: 50ch; color: var(--muted); line-height: 1.55; }
-.story-link { color: var(--ink); text-decoration: underline; text-underline-offset: .18em; }
+.hero.about-hero {
+  grid-template-areas: "identity portrait" "bio portrait";
+  grid-template-columns: minmax(0, 1fr) minmax(0, .88fr);
+  column-gap: clamp(1rem, 5vw, 4rem);
+  row-gap: 1.2rem;
+}
+.about-hero .hero-type { grid-area: identity; align-self: end; }
+.founder-intro { grid-area: bio; align-self: start; max-width: 39ch; color: var(--muted); font-size: 1.06rem; }
+.founder-portrait { grid-area: portrait; position: relative; width: min(80%, 17rem); margin: 0 auto; }
+.portrait-photo { display: block; width: 100%; height: auto; border-radius: 50%; }
+.portrait-signature { position: absolute; bottom: -2%; right: -9%; width: 43%; height: auto; }
+.venture-brand { display: flex; align-items: center; gap: .85rem; margin-bottom: 1rem; }
+.venture-brand > img { flex: none; width: clamp(2.8rem, 4vw, 3.75rem); height: auto; border-radius: 20%; }
+.venture-brand h3 { margin: .2rem 0 0; }
+.programme-credit { display: inline-flex; align-items: center; gap: .7rem; margin-bottom: .55rem; }
+.programme-credit img { display: block; width: 4.8rem; height: auto; padding: .25rem; background: white; border-radius: .3rem; }
+.programme-credit strong, .programme-credit small { display: block; }
+.programme-credit small { color: var(--muted); }
+.venture h4.project-brand { display: flex; align-items: center; gap: .55rem; margin-bottom: .45rem; }
+.project-brand img { border-radius: 20%; }
+@media (max-width: 600px) {
+  .hero.about-hero { grid-template-areas: "identity portrait" "bio bio"; grid-template-columns: 1fr 1fr; align-items: center; }
+  .about-hero .hero-type { align-self: center; }
+  .founder-portrait { width: min(90%, 10rem); }
+  .founder-intro { font-size: 1rem; }
+}
 .venture .about-action { gap: .7rem; }
 .venture a:hover { color: var(--cyan); }
 .venture .about-action:hover { background: var(--cyan); color: var(--base); }

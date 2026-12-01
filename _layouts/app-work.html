@@ -34,16 +34,25 @@
   </article>
 {% elsif page.section == "about" %}
   <article class="about-page">
-    <header class="hero about-hero"><div class="hero-type"><p class="kicker">About</p><h1>Kenny<br><em>Lee<span>.</span></em></h1><p>I’m a Hong Kong founder and developer. I like trying new technology on problems I can see around me.</p></div>
-      <img class="tag" src="/assets/work/graffiti.svg" width="600" height="315" alt=""></header>
+    <header class="hero about-hero">
+      <div class="hero-type"><p class="kicker">About</p><h1>Kenny<br><em>Lee<span>.</span></em></h1></div>
+      <div class="founder-portrait">
+        <img class="portrait-photo" src="/assets/work/kenny-portrait.svg" width="660" height="660" alt="Kenny Lee holding his violin">
+        <img class="portrait-signature" src="/assets/work/graffiti.svg" width="600" height="315" alt="">
+      </div>
+      <p class="founder-intro">I’m a Hong Kong founder and developer. I like trying new technology on problems I can see around me.</p>
+    </header>
     <section class="founder-story" aria-labelledby="founder-title">
       <h2 id="founder-title">My founder story</h2>
       <div class="ventures">
         <section class="venture">
-          <p class="kicker">CEO &amp; Founder</p>
-          <h3>GeNew</h3>
-          <p>We joined the <a class="story-link" href="https://www.hkstp.org/en/programmes/ideation">HKSTP Ideation Programme</a> and won support through the 2025/26 ECMS Ideation Funding Scheme.</p>
-          <h4>HKJetso</h4>
+          <header class="venture-brand"><img src="/assets/work/genew.svg" width="60" height="60" alt=""><div><p class="kicker">CEO &amp; Founder</p><h3>GeNew</h3></div></header>
+          <a class="programme-credit" href="https://www.hkstp.org/en/programmes/ideation">
+            <img src="/assets/work/hkstp.svg" width="118" height="65" alt="">
+            <span><strong>HKSTP Ideation Programme</strong><small>2027 cohort</small></span>
+          </a>
+          <p>Winner of the 2025/26 FCMS Ideation Funding Scheme.</p>
+          <h4 class="project-brand"><img src="/assets/work/hkjetso.svg" width="36" height="36" alt="">HKJetso</h4>
           <p>We built a map of Hong Kong deals. Pick a neighbourhood to find nearby shops and see which coupons you can use.</p>
           <a class="about-action" href="https://hkjetso.net/en/home">Visit HKJetso <span aria-hidden="true">↗</span></a>
           <div class="exhibition">
@@ -52,8 +61,7 @@
           </div>
         </section>
         <section class="venture">
-          <p class="kicker">Founder</p>
-          <h3>Almost Finished Studio</h3>
+          <header class="venture-brand"><img src="/assets/work/almost-finished-studio.svg" width="60" height="60" alt=""><div><p class="kicker">Founder</p><h3>Almost Finished Studio</h3></div></header>
           <p>My independent studio is home to the small apps I build and the social media accounts I run.</p>
           <ul class="studio-apps">
             {% for item in site.data.released_apps limit:3 %}
