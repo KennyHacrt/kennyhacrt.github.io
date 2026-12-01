@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111015">
   {% if page.app %}{% assign app = site.data.released_apps | where: "slug", page.app | first %}{% endif %}
-  <title>{% if app %}{{ app.name | escape }}{% else %}App catalogue{% endif %} · Kenny Lee</title>
-  <meta name="description" content="{% if app %}{{ app.summary | escape }}{% else %}Explore Kenny Lee’s released apps for iPhone and Android.{% endif %}">
-  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <title>{% if app %}{{ app.name | escape }}{% elsif page.section == "about" %}About{% elsif page.section == "missing" %}Page not found{% else %}App catalogue{% endif %} · Kenny Lee</title>
+  <meta name="description" content="{% if app %}{{ app.summary | escape }}{% elsif page.section == "about" %}Kenny Lee, mobile app developer in Hong Kong and founder of Almost Finished Studio.{% else %}Explore Kenny Lee’s released apps for iPhone and Android.{% endif %}">
+  <link rel="icon" href="/assets/work/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/work/catalogue.css">
   <script src="/assets/work/catalogue.js" defer></script>
 </head>
@@ -15,7 +15,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="frame mast-inner">
   <a class="wordmark" href="/" aria-label="Kenny Lee, home"><span class="stamp" aria-hidden="true">K</span>Kenny Lee</a>
-  <nav aria-label="Main"><a href="/portfolio/" aria-current="{% if app %}false{% else %}page{% endif %}">Apps</a><a href="/about/">About</a><a href="/cv/">CV</a><button class="theme" type="button" aria-label="Switch to light theme" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button></nav>
+  <nav aria-label="Main"><a href="/portfolio/" aria-current="{% if page.section == "about" or page.section == "missing" %}false{% else %}page{% endif %}">Apps</a><a href="/about/"{% if page.section == "about" %} aria-current="page"{% endif %}>About</a><button class="theme" type="button" aria-label="Switch to light theme" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg></button></nav>
 </div></header>
 <main id="main" class="frame">
 {% if app %}
@@ -32,6 +32,15 @@
     {% if app.note %}<p class="note">{{ app.note | escape }}</p>{% endif %}
     <p class="resource"><a href="{{ app.privacy | escape }}">Privacy policy</a></p>
   </article>
+{% elsif page.section == "about" %}
+  <article class="about-page">
+    <header class="hero about-hero"><div class="hero-type"><p class="kicker">About</p><h1>Kenny<br><em>Lee<span>.</span></em></h1><p>I’m a mobile app developer in Hong Kong and the founder of Almost Finished Studio.</p></div>
+      <img class="tag" src="/assets/work/graffiti.svg" width="600" height="315" alt=""></header>
+    <section class="about-work"><h2>My work</h2><div><p>I build apps for iPhone and Android. Pathfolio turns walks into a personal map. Chat Export Viewer lets you read your old WhatsApp conversations offline.</p><a class="about-action" href="/portfolio/#apps">Explore my apps</a></div></section>
+    <section class="about-work"><h2>Get in touch</h2><div class="about-links"><a href="https://linkedin.com/in/ming-hin-lee-31a10331b">LinkedIn</a><a href="mailto:lee.mh.kenny@gmail.com">Email me</a></div></section>
+  </article>
+{% elsif page.section == "missing" %}
+  <section class="hero"><div class="hero-type"><p class="kicker">404</p><h1>Page<br><em>not found<span>.</span></em></h1><p><a class="about-action" href="/portfolio/">Back to apps</a></p></div><img class="tag" src="/assets/work/graffiti.svg" width="600" height="315" alt=""></section>
 {% else %}
   <section class="hero">
     <div class="hero-type"><h1>App<br><em>catalogue<span>.</span></em></h1><p>Explore my published apps for iPhone and Android.</p></div>
