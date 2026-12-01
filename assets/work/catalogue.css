@@ -75,6 +75,8 @@ footer{justify-content:space-between;padding:2.25rem 0 2.75rem;gap:1rem}
 .about-hero .kicker{margin:0 0 1rem;color:var(--cyan);font-size:.95rem}
 .about-work{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:2.1rem 0;border-top:1px solid var(--line)}
 .about-work p{color:var(--muted);max-width:38rem;font-size:1.1rem;line-height:1.65}
-.about-action{display:inline-flex;margin:.9rem 0 0;min-height:44px;align-items:center;background:var(--ink);color:var(--base);border-radius:6px;padding:.45rem 1rem;font-weight:700}
-.about-links{display:flex;align-items:center;gap:1.5rem}.about-links a{text-decoration:underline;text-underline-offset:4px}
+.about-action{margin:.9rem 0 0}
+.about-action,.about-links a{display:inline-flex;min-height:44px;align-items:center;background:var(--ink);color:var(--base);border-radius:6px;padding:.45rem 1rem;font-weight:700}
+.about-links{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem}
+.about-links a:hover{background:var(--cyan);color:var(--base)}
 @media(max-width:600px){.about-work{grid-template-columns:1fr;gap:.75rem;padding:1.6rem 0}.about-hero{grid-template-columns:1.2fr .8fr}}
