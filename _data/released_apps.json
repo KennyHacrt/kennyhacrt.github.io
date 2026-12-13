@@ -29,6 +29,39 @@
     ]
   },
   {
+    "slug": "koinz",
+    "name": "Koinz: AI Money Tracker",
+    "category": "Finance",
+    "summary": "Track spending across wallets and split bills with friends.",
+    "description": "See where your money goes across wallets, trips and projects. Koinz keeps transfers separate from everyday spending and helps you follow shared bills from the first payment to the last repayment.",
+    "features": [
+      "Record income, expenses and transfers across wallets.",
+      "Group spending by trip or project and review it by category.",
+      "Track recurring payments, shared bills and repayments."
+    ],
+    "apple": "https://apps.apple.com/app/id6833355479",
+    "privacy": "https://kennyhacrt.github.io/koinz-privacy/",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/41/9d/46419d18-5312-0d89-7b8c-7f91490c0eb1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "screens": [
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/0f/2e/ef0f2e7f-7bad-1b4d-13e5-af19c88e4d38/01-overview.png/320x480bb.jpg",
+        "alt": "Koinz iOS screenshot 1"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/24/d2/0224d26b-22f4-2668-b7fd-30ec37337196/02-accounts.png/320x480bb.jpg",
+        "alt": "Koinz iOS screenshot 2"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/4c/0c/434c0c04-f0b6-5ba9-43a4-4f3a2b441588/03-ledger.png/320x480bb.jpg",
+        "alt": "Koinz iOS screenshot 3"
+      },
+      {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/08/14/4a081436-4dd3-c309-45fc-e1cf3e6e5f87/04-ios-import.png/320x480bb.jpg",
+        "alt": "Koinz iOS screenshot 4"
+      }
+    ]
+  },
+  {
     "slug": "chat-export-viewer",
     "name": "Chat Export Viewer",
     "category": "Messaging",
